@@ -1,4 +1,3 @@
-Build webgl
 Klasy:
 - karta akcji (scriptable object)
 - postać (player controler)
