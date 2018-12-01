@@ -36,3 +36,6 @@ Przeciwnicy:
 Menu główne:
 - play
 - settings
+
+Scenariusz:
+Znudzona księżniczka postanowiła opuścić swoje więzienie. 
