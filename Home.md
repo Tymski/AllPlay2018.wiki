@@ -1,3 +1,4 @@
+Build webgl
 Klasy:
 - karta akcji (scriptable object)
 - postać (player controler)
@@ -27,3 +28,12 @@ Ekran walki:
 Eksploracja:
 - loot zebrany
 
+Ekran końca gry
+level końcowy, przycisk zagraj jeszcze raz
+
+Przeciwnicy:
+- mają predefiniowane/losowane zachowania
+
+Menu główne:
+- play
+- settings
